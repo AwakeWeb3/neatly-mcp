@@ -1,0 +1,10 @@
+{
+  "name": "neatly",
+  "version": "1.7.0",
+  "description": "Check a rental car, vacation rental, hotel or security deposit damage bill against the company's own rules and the law, and have neatly handle the dispute. US and Australia. No sign-in.",
+  "mcpServers": {
+    "neatly": {
+      "httpUrl": "https://checkneatly.com/mcp"
+    }
+  }
+}
